@@ -1,12 +1,12 @@
 {
-  "aggregate_sha256": "9a4ae283ea3f9bde5b06838ea8a79daf040900ded3b4d59c7503abf51302628f",
-  "created_utc": "2026-11-23T08:39:11Z",
+  "aggregate_sha256": "436672e03cd3d2928cf30972ff91ff225846d40e84b950934312ace13b4a21da",
+  "created_utc": "2026-12-12T13:51:56Z",
   "file_count": 233,
   "files": [
     {
       "path": "CS_Manager.exe",
-      "sha256": "17e28934f67b03e4cbc51e10e83d5b4247e3cfb3803c080e1b8dc49860d647f6",
-      "size": 3833677
+      "sha256": "d710acb3b28ffc558a65f4aea79798453c38e634326ad4129e3eca441e897aad",
+      "size": 3835070
     },
     {
       "path": "README.md",
@@ -624,23 +624,23 @@
       "size": 404
     },
     {
-      "path": "_internal/cs_manager/resources/web/chat/assets/index-B7iFkPJI.css",
-      "sha256": "5e227b4728b1619b808d098bee2a0014085e7ef76381e78239b26c520639ebdf",
-      "size": 18255
+      "path": "_internal/cs_manager/resources/web/chat/assets/index-BLymnmGd.css",
+      "sha256": "b21eb823dfa58067fea5576f3cfc251a728c9b3e293e39076ea9ea8d8baa69a9",
+      "size": 18277
     },
     {
-      "path": "_internal/cs_manager/resources/web/chat/assets/index-Cnv7DPKR.js",
+      "path": "_internal/cs_manager/resources/web/chat/assets/index-C2C_klb3.js",
       "sha256": "23859c33ce15b095875640f7199840e19047b6f5767bd04e6c913d4ca988f052",
       "size": 243182
     },
     {
       "path": "_internal/cs_manager/resources/web/chat/build-info.json",
-      "sha256": "e01aa434b46a54b609b82add92f9ebe109f3db010c47551f7225ac940ebcc8ed",
+      "sha256": "ca6c3b069728c136c7c11f939850b29337120b0e7b51c7508bb931e0cc98c584",
       "size": 90
     },
     {
       "path": "_internal/cs_manager/resources/web/chat/index.html",
-      "sha256": "d5a3dfa82270f0eb88978058d89c4aea6222e875ba70434cb5a8764f5f942d2f",
+      "sha256": "4c28906217bceefea33277fa271669a3fc920a1e2851f403041b97783591c49d",
       "size": 395
     },
     {
@@ -1165,12 +1165,12 @@
     },
     {
       "path": "installed_release.json",
-      "sha256": "7a93bbab747180a5aeeaf83648dac01b0bdf11bbd6025baaca4e3a3a956fcb0c",
+      "sha256": "94cb6d9ebd7cc659d1fc990fc0e58dafb6a18276095751a335e5e2a5299874e3",
       "size": 278
     }
   ],
   "hash_algorithm": "sha256",
-  "release_id": "2026.11.23-r1",
+  "release_id": "2026.12.09-r1",
   "schema_version": 1,
-  "total_bytes": 363498436
+  "total_bytes": 363499851
 }

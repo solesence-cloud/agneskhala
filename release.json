@@ -1,17 +1,17 @@
 {
     "schema_version":  1,
     "app_id":  "DH.CSManager",
-    "release_id":  "2026.11.30-r1",
-    "archive":  "releases/2026.11.30-r1/CS_Manager-2026.11.30-r1.zip",
-    "archive_sha256":  "144e3d42b65625b6ddf332472f00151314dc210578c9106401a17c3bebed9a01",
-    "archive_url":  "https://csm-2026.com/releases/2026.11.30-r1/CS_Manager-2026.11.30-r1.zip",
-    "release_url":  "https://csm-2026.com/releases/2026.11.30-r1",
+    "release_id":  "2026.12.09-r1",
+    "archive":  "releases/2026.12.09-r1/CS_Manager-2026.12.09-r1.zip",
+    "archive_sha256":  "8c8883b0394e378cc49e8a732e682527778671a9c35beef23578e1f6d4d9e0b4",
+    "archive_url":  "https://csm-2026.com/releases/2026.12.09-r1/CS_Manager-2026.12.09-r1.zip",
+    "release_url":  "https://csm-2026.com/releases/2026.12.09-r1",
     "objects_url":  "https://csm-2026.com/releases/objects",
-    "manifest":  "releases/2026.11.30-r1/manifest.json",
-    "manifest_signature":  "releases/2026.11.30-r1/manifest.json.sig",
+    "manifest":  "releases/2026.12.09-r1/manifest.json",
+    "manifest_signature":  "releases/2026.12.09-r1/manifest.json.sig",
     "notes":  [
-                  "봇 방의 거절 안내가 한 글자씩 세로로 서던 것을 바로잡았습니다.",
-                  "Final Insp 로그 줄에도 마우스를 올리면 뜻 풀이가 뜹니다.",
-                  "로그 검색 중 로그아웃할 때 등 앱이 드물게 꺼지던 것 두 가지를 고쳤습니다."
+                  "로그아웃하거나 화면을 닫는 사이 불러오던 일이 끝나도 앱이 꺼지지 않습니다.",
+                  "대화·회의·메모·교육·게임·이슈·내 일 등 여러 화면을 같은 방식으로 고쳤습니다.",
+                  "오래 켜 두고 화면을 자주 오가도 더 안정적으로 동작합니다."
               ]
 }
