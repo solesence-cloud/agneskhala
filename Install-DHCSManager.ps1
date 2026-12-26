@@ -64,7 +64,7 @@ function Get-FolderProcesses {
     foreach ($process in @(Get-CimInstance Win32_Process -ErrorAction SilentlyContinue)) {
         if ($process.ProcessId -eq $PID) { continue }
         if ($process.ExecutablePath -and $process.ExecutablePath.StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase)) {
-            [pscustomobject]@{ Name = $process.Name; ProcessId = $process.ProcessId; RunsFromFolder = $true }; continue
+            [pscustomobject]@{ Name = $process.Name; ProcessId = $process.ProcessId; RunsFromFolder = $true; AgentDoor = [string]$process.CommandLine -match '\s--agent-door(\s|$)' }; continue
         }
         $directory = Get-ProcessDirectory -ProcessId ([int]$process.ProcessId)
         if ($directory -and ($directory.TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar).StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase)) {
@@ -138,6 +138,12 @@ if ([string]::IsNullOrWhiteSpace($installParent) -or $installRoot -eq $installPa
 $safeInstall = Assert-Descendant $installRoot $installParent
 # Checked before downloading: files of a running app cannot be replaced, so there is no point fetching the archive.
 $running = @(Test-AppRunning -Root $safeInstall)
+# An agent (Claude Code etc.) keeps CS_Manager.exe --agent-door alive with no window: say what to close, never end it.
+$doors = @($running | Where-Object { $_.AgentDoor })
+if ($doors.Count -gt 0) {
+    $also = if ($doors.Count -lt $running.Count) { ' Close the DH.CSManager window too.' } else { '' }
+    throw "An agent (such as Claude Code) is still connected to DH.CSManager: $(Format-Holders $doors). Close the agent and run the update again.$also"
+}
 if ($running.Count -gt 0) { throw "DH.CSManager is running: $(Format-Holders $running). Close it and run the update again." }
 # A program that only has the folder as its working directory (2026-09-16: a VNC viewer that must
 # stay open) blocks moving the folder itself, but not the files inside it. Then the contents are

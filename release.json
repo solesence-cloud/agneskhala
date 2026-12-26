@@ -1,17 +1,17 @@
 {
-    "schema_version":  1,
-    "app_id":  "DH.CSManager",
-    "release_id":  "2026.12.18-r1",
-    "archive":  "releases/2026.12.18-r1/CS_Manager-2026.12.18-r1.zip",
-    "archive_sha256":  "2259139476c427a8862d3c90450ef3f1218725eeb32a13833d978904eb54ea5f",
-    "archive_url":  "https://csm-2026.com/releases/2026.12.18-r1/CS_Manager-2026.12.18-r1.zip",
-    "release_url":  "https://csm-2026.com/releases/2026.12.18-r1",
-    "objects_url":  "https://csm-2026.com/releases/objects",
-    "manifest":  "releases/2026.12.18-r1/manifest.json",
-    "manifest_signature":  "releases/2026.12.18-r1/manifest.json.sig",
-    "notes":  [
-                  "화면이 가끔 비어 보이던 문제를 고쳤습니다.",
-                  "메모의 할 일 줄이 왼쪽 선을 넘지 않고, 복사해 붙여도 할 일·끝냄 표시가 그대로 남습니다. 다른 앱에는 ✓/☐ 로 붙습니다.",
-                  "카테고리 이름 칸은 바깥을 누르면 닫히고, 앱 오류는 이 PC 안에만 기록됩니다."
-              ]
+  "schema_version": 1,
+  "app_id": "DH.CSManager",
+  "release_id": "2026.12.26-r1",
+  "archive": "releases/2026.12.26-r1/CS_Manager-2026.12.26-r1.zip",
+  "archive_sha256": "13cf9de645b98ca9f35f2f83a96187c9767317e8c87bdd103f43b0ea5cc907e3",
+  "archive_url": "https://csm-2026.com/releases/2026.12.26-r1/CS_Manager-2026.12.26-r1.zip",
+  "release_url": "https://csm-2026.com/releases/2026.12.26-r1",
+  "objects_url": "https://csm-2026.com/releases/objects",
+  "manifest": "releases/2026.12.26-r1/manifest.json",
+  "manifest_signature": "releases/2026.12.26-r1/manifest.json.sig",
+  "notes": [
+    "「나」 → 「Agent Link」: 이 PC 의 에이전트가 내 자료를 읽기만 합니다. 처음엔 닫힘.",
+    "「읽기 권한」에서 고릅니다. 읽은 내용은 그 AI 서비스로 나갈 수 있습니다.",
+    "업데이트 때 에이전트가 앱을 잡고 있으면 끄라고 안내하고 멈춥니다."
+  ]
 }

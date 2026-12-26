@@ -235,6 +235,7 @@ powershell -ExecutionPolicy Bypass -File .\Install-DHCSManager.ps1 -NonInteracti
 스크립트가 최신 버전 정보를 서버에서 알아서 확인합니다.
 
 **1. 앱을 완전히 끕니다.** 창을 닫고, 작업표시줄 오른쪽 아이콘도 우클릭해서 끕니다.
+「Agent Link」 를 쓰고 있으면 그 에이전트(Claude Code 등)도 끕니다.
 
 **2. 처음에 받은 폴더에서** 2단계처럼 PowerShell 을 열고 칩니다.
 
@@ -264,6 +265,7 @@ powershell -ExecutionPolicy Bypass -File .\Update-DHCSManager.ps1
 | `Install-DHCSManager.ps1 을(를) 찾을 수 없습니다` | 다른 폴더에서 열림 | 2단계대로 **받은 폴더**에서 PowerShell 을 엽니다 |
 | 설치 중 서버에 연결 못 한다고 함 | 사내 방화벽이 `csm-2026.com` 을 막음 | 운영자에게 알림 |
 | 설치가 한참 멈춘 것처럼 보임 | 210MB를 받는 중 | 1~10분 기다립니다. 창을 닫지 마세요 |
+| `An agent ... is still connected` 로 중단됨 | 에이전트(Claude Code 등)가 이 앱을 뒤에서 쓰는 중 | 에이전트를 끄고 다시 돌립니다 |
 | `SHA-256 mismatch` 로 중단됨 | 받다가 끊겼음 | 한 번 더 돌려 봅니다. 또 그러면 **설치하지 말고** 운영자에게 알립니다 |
 | 파란 경고창이 뜸 | 인증서 없는 사내 앱 | `추가 정보` → `실행` (4단계) |
 | 백신이 파일을 지움 | 사내 앱을 모름 | 운영자에게 알림. 백신을 끄지는 말 것 |
