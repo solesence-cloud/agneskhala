@@ -1,22 +1,22 @@
 {
-  "aggregate_sha256": "b7221a27f486056b7a36c27fbd0a256e42900ca3454de610ad7d34d8b4ea8218",
-  "created_utc": "2026-12-18T04:39:02Z",
-  "file_count": 234,
+  "aggregate_sha256": "b9986f3bfe3e05adf42333f8f3c52c2e3763a5dfc0084b30fe8454b4b7b35d0b",
+  "created_utc": "2026-12-29T07:51:48Z",
+  "file_count": 238,
   "files": [
     {
       "path": "CS_Manager.exe",
-      "sha256": "1f0e5dbb13314d159bfc00cde36092e07591f0c79e684d640797a6047ac915a0",
-      "size": 3899533
+      "sha256": "1550ece19d63a34d6351cc14bcff74e2b907bb13c3b2000d2f7345d02f8fad69",
+      "size": 3945712
     },
     {
       "path": "README.md",
-      "sha256": "e42fcfadfb117baa2a6e8d24b0e350caf3eddefd46e4404335f68de624900c0c",
-      "size": 15993
+      "sha256": "078068e65b04477b3693e96c124e5ec92880b6b51a2f4bbba9b41943d1eeebe3",
+      "size": 16845
     },
     {
       "path": "START-HERE.md",
-      "sha256": "e3bee6133594f53067e80175938f51173cce50a65e79c98c6b513385e69d0fea",
-      "size": 14706
+      "sha256": "c9f0ffa552d979fccf0e0131279f1c7e11b57c8b0561edc8ef8b31ea35b53de1",
+      "size": 14648
     },
     {
       "path": "_internal/PySide6/MSVCP140.dll",
@@ -567,6 +567,26 @@
       "path": "_internal/cs_manager/resources/web/admin/index.html",
       "sha256": "22d7c144cafc3a3c1b33af401237d3b60d8c6fb21078decb10aa6d7d50adf2ce",
       "size": 648
+    },
+    {
+      "path": "_internal/cs_manager/resources/web/agent/assets/index-B0TfxBjb.js",
+      "sha256": "76c0ea202c790a0dbe55e13e78f884194a22b16e736e6a432ce652ae0e33f59f",
+      "size": 224242
+    },
+    {
+      "path": "_internal/cs_manager/resources/web/agent/assets/index-CMm_zNm_.css",
+      "sha256": "3f2402b29b266dc02f3279588588c21fd6f45fcc8c70a825bd6ec6bbf9480c8a",
+      "size": 6711
+    },
+    {
+      "path": "_internal/cs_manager/resources/web/agent/build-info.json",
+      "sha256": "086af4eb39683b0eb40a3de2f7c2543a908b5ae3fe958f2bee23e8e5d87d5de1",
+      "size": 90
+    },
+    {
+      "path": "_internal/cs_manager/resources/web/agent/index.html",
+      "sha256": "ae9f4438102d49e54ac665c3f6f0beebeb346b338d2e3e064aa799b0cd64449e",
+      "size": 636
     },
     {
       "path": "_internal/cs_manager/resources/web/analysis/assets/index-sM1KTR_h.js",
@@ -1170,12 +1190,12 @@
     },
     {
       "path": "installed_release.json",
-      "sha256": "4103f44f55fc86c9785a4cc068fc3cbfb650efb312e91238879bc426398d0db0",
+      "sha256": "c663cd9fa44d678be4c861073c6ae81e2004bd5269991d64fa200afe54df7835",
       "size": 278
     }
   ],
   "hash_algorithm": "sha256",
-  "release_id": "2026.12.18-r1",
+  "release_id": "2026.12.29-r1",
   "schema_version": 1,
-  "total_bytes": 363605342
+  "total_bytes": 363883994
 }
