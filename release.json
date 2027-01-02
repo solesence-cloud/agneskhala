@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "app_id": "DH.CSManager",
-  "release_id": "2026.12.29-r1",
-  "archive": "releases/2026.12.29-r1/CS_Manager-2026.12.29-r1.zip",
-  "archive_sha256": "28217df73979391a0765c316ac4016640fddc1d8152f8aa69583835621168672",
-  "archive_url": "https://csm-2026.com/releases/2026.12.29-r1/CS_Manager-2026.12.29-r1.zip",
-  "release_url": "https://csm-2026.com/releases/2026.12.29-r1",
+  "release_id": "2027.01.02-r1",
+  "archive": "releases/2027.01.02-r1/CS_Manager-2027.01.02-r1.zip",
+  "archive_sha256": "7f71382c78b8a140cdaef333afdae336722a30ff714e5839c73f45f505c8f2ad",
+  "archive_url": "https://csm-2026.com/releases/2027.01.02-r1/CS_Manager-2027.01.02-r1.zip",
+  "release_url": "https://csm-2026.com/releases/2027.01.02-r1",
   "objects_url": "https://csm-2026.com/releases/objects",
-  "manifest": "releases/2026.12.29-r1/manifest.json",
-  "manifest_signature": "releases/2026.12.29-r1/manifest.json.sig",
+  "manifest": "releases/2027.01.02-r1/manifest.json",
+  "manifest_signature": "releases/2027.01.02-r1/manifest.json.sig",
   "notes": [
-    "에이전트가 봇에게 묻고, 서버 계정 비밀번호를 다시 설정할 수 있습니다",
-    "확인 창과 메뉴에서 글자 획이 빠져 보이던 것을 고쳤습니다",
-    "로그 탐색기의 휴지통으로 삭제가 늘 실패하던 것을 고쳤습니다"
+    "새 디자인과 테마: 모든 화면이 새 모양입니다. 설정에서 테마와 글자 크기를 고릅니다.",
+    "원격: IP 를 누르면 이제 복사됩니다. 접속은 왼쪽 「접속」 단추를 누르세요.",
+    "My Work: 카드에서 바로 출근·퇴근합니다. 창이 좁으면 팀 이슈가 아래에 있습니다."
   ]
 }
